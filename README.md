@@ -1,2 +1,2 @@
-# purebloom-skincare-
-pure bloom-Destination for  gentle skincare products and healthy, glowing skin
+# purebloom-
+Destination for  gentle skincare products and healthy, glowing skin
