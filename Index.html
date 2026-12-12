@@ -1,0 +1,264 @@
+# PURE-BLOOM
+Destination for  gentle skincare products and healthy, glowing skin
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pure Bloom | Luxury Skincare</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+font-family:'Poppins',sans-serif;
+background:#fff;
+color:#333;
+line-height:1.6;
+overflow-x:hidden;
+}
+
+/* HEADER */
+
+header{
+position:fixed;
+width:100%;
+top:0;
+left:0;
+z-index:1000;
+background:rgba(255,255,255,0.95);
+backdrop-filter:blur(12px);
+box-shadow:0 2px 15px rgba(0,0,0,.06);
+}
+
+.container{
+width:90%;
+max-width:1200px;
+margin:auto;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 0;
+}
+
+.logo{
+font-family:'Cormorant Garamond',serif;
+font-size:34px;
+font-weight:700;
+color:#7b8f5c;
+letter-spacing:1px;
+}
+
+.nav-links{
+display:flex;
+gap:30px;
+}
+
+.nav-links a{
+text-decoration:none;
+color:#333;
+font-weight:500;
+transition:.3s;
+}
+
+.nav-links a:hover{
+color:#7b8f5c;
+}
+
+/* HERO */
+
+.hero{
+height:100vh;
+background:
+linear-gradient(rgba(255,255,255,.5),
+rgba(255,255,255,.5)),
+url('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=1600&q=80');
+background-size:cover;
+background-position:center;
+display:flex;
+align-items:center;
+}
+
+.hero-content{
+max-width:700px;
+}
+
+.hero h1{
+font-family:'Cormorant Garamond',serif;
+font-size:5rem;
+line-height:1.1;
+margin-bottom:20px;
+color:#2d2d2d;
+}
+
+.hero p{
+font-size:1.2rem;
+margin-bottom:30px;
+color:#555;
+}
+
+.btn{
+display:inline-block;
+padding:15px 35px;
+background:#7b8f5c;
+color:white;
+text-decoration:none;
+border-radius:50px;
+transition:.3s;
+font-weight:500;
+}
+
+.btn:hover{
+background:#617145;
+transform:translateY(-3px);
+}
+
+/* SECTION */
+
+section{
+padding:100px 0;
+}
+
+.section-title{
+text-align:center;
+margin-bottom:60px;
+}
+
+.section-title h2{
+font-family:'Cormorant Garamond',serif;
+font-size:3rem;
+color:#7b8f5c;
+}
+
+/* ABOUT */
+
+.about{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:60px;
+align-items:center;
+}
+
+.about img{
+width:100%;
+border-radius:20px;
+}
+
+.about h3{
+font-size:2rem;
+margin-bottom:20px;
+}
+
+/* PRODUCTS */
+
+.products{
+background:#faf8f4;
+}
+
+.product-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:30px;
+}
+
+.product-card{
+background:white;
+border-radius:20px;
+overflow:hidden;
+box-shadow:0 10px 25px rgba(0,0,0,.08);
+transition:.4s;
+}
+
+.product-card:hover{
+transform:translateY(-10px);
+}
+
+.product-card img{
+width:100%;
+height:320px;
+object-fit:cover;
+}
+
+.product-info{
+padding:25px;
+}
+
+.product-info h3{
+margin-bottom:10px;
+}
+
+.price{
+color:#7b8f5c;
+font-size:1.3rem;
+font-weight:600;
+margin-top:12px;
+}
+
+/* BENEFITS */
+
+.benefit-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.benefit{
+padding:40px;
+background:#fff;
+text-align:center;
+border-radius:16px;
+box-shadow:0 5px 15px rgba(0,0,0,.05);
+}
+
+.benefit h3{
+margin:15px 0;
+color:#7b8f5c;
+}
+
+/* TESTIMONIALS */
+
+.testimonials{
+background:#faf8f4;
+}
+
+.testimonial-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(300px,1fr));
+gap:30px;
+}
+
+.testimonial{
+background:white;
+padding:30px;
+border-radius:16px;
+box-shadow:0 5px 15px rgba(0,0,0,.05);
+}
+
+.customer{
+margin-top:15px;
+font-weight:600;
+color:#7b8f5c;
+}
+
+/* NEWSLETTER */
+
+.newsletter{
+background:#7b8f5c;
+color:white;
+padding:80px 20px;
+text-align:center;
+border-radius
